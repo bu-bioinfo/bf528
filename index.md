@@ -386,13 +386,12 @@ accounts for 20%.
 |     | 11/25 |                                            | NO CLASS | Thanksgiving Recess                                                   |                         |
 |     | 11/28 |                                            | NO CLASS | Thanksgiving Recess                                                   |                         |
 | Mon | 11/30 | [14]({{ site.baseurl }}/lectures/week-14/) | Lab      | Lab 16 — Single Cell Marker Gene Analysis                             |                         |
-| Wed | 12/2  | [14]({{ site.baseurl }}/lectures/week-14/) | Lab      | Final Project Working Session                                         | P3 due — Final assigned |
-| Fri | 12/4  | [14]({{ site.baseurl }}/lectures/week-14/) | Lab      | Lab 17 — Single Cell Pseudobulk Analysis                              |                         |
-| Mon | 12/7  | [15]({{ site.baseurl }}/lectures/week-15/) | Lab      | Lab 18 - Single Cell Biological Analysis                              |                         |
-| Wed | 12/9  | [15]({{ site.baseurl }}/lectures/week-15/) | Lab      | Final Project Working Session                                         |                         |
-|     | 12/20 |                                            |          |                                                                       | Final Project Due       |
-
-
+| Wed | 12/2  | [14]({{ site.baseurl }}/lectures/week-14/) | Lab      | Lecture - Integration                                         |                         |
+| Fri | 12/4  | [14]({{ site.baseurl }}/lectures/week-14/) | Lab      | Lab 17 — Single Cell Integration Part 1                             |                         |
+| Mon | 12/7  | [15]({{ site.baseurl }}/lectures/week-15/) | Lab      | Lab 18 - Single Cell Integration Part 2                             |                         |
+| Wed | 12/9  | [15]({{ site.baseurl }}/lectures/week-15/) | Lab      | Open Office Hours / Feedback                                         |   Project 3 Due         |
+| Mon | 12/14 |                                            |          |                                                                       | Revisions Project 2     |
+ 
 ## A note on AI use in this syllabus
 
 This syllabus was developed in keeping with the same principles
